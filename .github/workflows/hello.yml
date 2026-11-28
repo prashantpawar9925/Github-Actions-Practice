@@ -10,7 +10,7 @@ jobs:
   # 1st Jobs (give indentation)
   say-hello:
   # creates a Epheremal conatiner with running 
-  runs-on: ubuntu-latest 
+  runs-on: 'ubuntu-latest' 
   # That Ephermal container will have steps to execute . hence name those steps and use run: run has the command
   steps:
     - name: Say-hello to everyone
