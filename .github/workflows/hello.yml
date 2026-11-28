@@ -1,0 +1,20 @@
+# workflow No indentation required for naming the workflow
+name: hello
+
+# On tells when your workflow should be run (Give indentation by tab )
+on: 
+  workflow_dispatch:  # These are the Events type like push, pull-request , workflow_dispatch(manaully trigger workflow run)
+
+# job tells what the workflow should do , there can be more tan jobs
+jobs:  
+  # 1st Jobs (give indentation)
+  say-hello:
+  # creates a Epheremal conatiner with running 
+  runs-on: ubuntu-latest 
+  # That Ephermal container will have steps to execute . hence name those steps and use run: run has the command
+  steps:
+    - name: Say-hello to everyone
+      run: echo "hello Prashant"
+
+
+
