@@ -1,5 +1,7 @@
-# This is flask app run 
+# This is flask app run
+
 from flask import Flask, render_template
+
 app = Flask(__name__)
 
 
