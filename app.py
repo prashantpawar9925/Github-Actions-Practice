@@ -1,4 +1,4 @@
-# This is flask app
+# This is flask app run from github Actions
 from flask import Flask, render_template
 app = Flask(__name__)
 
